@@ -138,7 +138,7 @@ def js_file(path, varname, payload, title):
     import json
     body = json.dumps(payload, ensure_ascii=False, separators=(',', ':'),
                       default=_default)
-    with open(path, 'w', encoding='utf-8') as f:
+    with open(path, 'w', encoding='utf-8', newline='\n') as f:
         f.write('/* %s — tools/ 의 생성기가 만든 가상 데이터입니다.\n'
                 ' * 실제 매출·거래처·상품은 한 줄도 들어 있지 않습니다. */\n'
                 % title)
